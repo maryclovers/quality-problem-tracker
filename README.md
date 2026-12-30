@@ -4,8 +4,6 @@ Tom comes in at ten to seven, the screen says 13.6, and there are 212 packs in t
 
 So I built the thing that keeps track. It follows a problem from "I found this" to "it is fixed and here is how we know", with somebody's name and a date on every step.
 
-**[Follow a problem from start to finish](https://maryclovers.github.io/quality-tracker/)**
-
 The store is made up, and so are the 15 problems. I wrote them from the kind of thing that goes wrong in a medicines store, a box to the wrong pharmacy, a controlled drug that will not add up, two people sharing a login.
 
 ## What it will not let you do
