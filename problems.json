@@ -1,0 +1,832 @@
+{
+ "store": "Fenwold Medicines Store",
+ "today": "2026-12-30",
+ "people": {
+  "Ruth": "responsible person",
+  "Dele": "warehouse lead",
+  "Priya": "quality officer",
+  "Tom": "warehouse",
+  "Ana": "warehouse",
+  "Sam": "driver",
+  "Grace": "deputy responsible person"
+ },
+ "problems": [
+  {
+   "n": 1,
+   "title": "The medicines fridge was too warm all night",
+   "harm": "major",
+   "where": "Fridge 2",
+   "cause_kind": "equipment",
+   "cause": "The seal wore out and the alarm could not reach anybody at night.",
+   "late_because": "",
+   "steps": [
+    {
+     "step": "reported",
+     "by": "Tom",
+     "on": "2026-09-07",
+     "note": "Came in at 6:50 and the screen said 13.6. It should be between 2 and 8. The alarm light was off."
+    },
+    {
+     "step": "contained",
+     "by": "Dele",
+     "on": "2026-09-07",
+     "note": "All 212 packs moved to Fridge 1 and marked do not use. The log for the night was saved."
+    },
+    {
+     "step": "stock decided",
+     "by": "Ruth",
+     "on": "2026-09-09",
+     "note": "The log shows 9 hours and 40 minutes above 8, with the highest at 13.6. The makers were asked about all 6 products. 5 said it is fine in writing. 1 would not, so 18 packs were destroyed."
+    },
+    {
+     "step": "cause found",
+     "by": "Priya",
+     "on": "2026-09-18",
+     "note": "The door seal had split at the bottom corner. Nobody heard the alarm because it only rings inside the building."
+    },
+    {
+     "step": "fix agreed",
+     "by": "Ruth",
+     "on": "2026-09-19",
+     "note": "Put in a new seal. That fixes this fridge. To stop it happening again, the alarm must ring somebody's phone, and that goes in as change C1."
+    },
+    {
+     "step": "fix done",
+     "by": "Dele",
+     "on": "2026-10-02",
+     "note": "New seal fitted on 21 September. New alarm live on 2 October, after it passed its tests."
+    },
+    {
+     "step": "proved",
+     "by": "Priya",
+     "on": "2026-11-09",
+     "note": "38 days of readings and nothing above 7.1. The alarm was set off on purpose twice at night and Dele answered both inside 10 minutes."
+    },
+    {
+     "step": "closed",
+     "by": "Ruth",
+     "on": "2026-11-10",
+     "note": "Closed."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "A box went to the wrong pharmacy",
+   "harm": "major",
+   "where": "Packing bench",
+   "cause_kind": "process",
+   "cause": "Two orders could be on one bench, and both labels came out at the same time.",
+   "late_because": "",
+   "steps": [
+    {
+     "step": "reported",
+     "by": "Sam",
+     "on": "2026-09-10",
+     "note": "The pharmacy on Beck Road rang to say they had somebody else's insulin."
+    },
+    {
+     "step": "contained",
+     "by": "Dele",
+     "on": "2026-09-10",
+     "note": "Collected in 2 hours in a cold box. The right pharmacy got theirs the same afternoon."
+    },
+    {
+     "step": "stock decided",
+     "by": "Ruth",
+     "on": "2026-09-10",
+     "note": "Destroyed. It had left our hands and nobody could show how it was kept."
+    },
+    {
+     "step": "cause found",
+     "by": "Priya",
+     "on": "2026-09-16",
+     "note": "Two orders were packed on the same bench and the labels were swapped. The bench has no line down the middle and both labels print together."
+    },
+    {
+     "step": "fix agreed",
+     "by": "Ruth",
+     "on": "2026-09-17",
+     "note": "One order on a bench at a time, and the label prints when the last item is scanned."
+    },
+    {
+     "step": "fix done",
+     "by": "Dele",
+     "on": "2026-09-24",
+     "note": "Printer changed and the bench marked."
+    },
+    {
+     "step": "proved",
+     "by": "Priya",
+     "on": "2026-10-26",
+     "note": "1,140 boxes since the change and none swapped."
+    },
+    {
+     "step": "closed",
+     "by": "Ruth",
+     "on": "2026-10-27",
+     "note": "Closed."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "14 packs on the shelf were past their expiry date",
+   "harm": "major",
+   "where": "Aisle 4",
+   "cause_kind": "process",
+   "cause": "Old stock was pushed out of sight, and the check did not look behind.",
+   "late_because": "",
+   "steps": [
+    {
+     "step": "reported",
+     "by": "Ana",
+     "on": "2026-09-14",
+     "note": "Found them at the back while putting new stock away. None had been sent out."
+    },
+    {
+     "step": "contained",
+     "by": "Ana",
+     "on": "2026-09-14",
+     "note": "Moved to the locked cage. The whole aisle was checked and there were no more."
+    },
+    {
+     "step": "stock decided",
+     "by": "Ruth",
+     "on": "2026-09-15",
+     "note": "Destroyed."
+    },
+    {
+     "step": "cause found",
+     "by": "Priya",
+     "on": "2026-09-22",
+     "note": "New stock goes in from the front, so the old stock gets pushed to the back. The monthly check only looks at the front row."
+    },
+    {
+     "step": "fix agreed",
+     "by": "Ruth",
+     "on": "2026-09-23",
+     "note": "Load from behind, and have the computer list anything with less than 3 months left every Monday."
+    },
+    {
+     "step": "fix done",
+     "by": "Dele",
+     "on": "2026-10-05",
+     "note": "Shelves turned round. First Monday list on 5 October."
+    },
+    {
+     "step": "proved",
+     "by": "Priya",
+     "on": "2026-11-09",
+     "note": "5 Mondays, 31 packs caught early, none expired on the shelf."
+    },
+    {
+     "step": "closed",
+     "by": "Ruth",
+     "on": "2026-11-10",
+     "note": "Closed."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The temperature log had a 3 hour gap",
+   "harm": "minor",
+   "where": "Main store",
+   "cause_kind": "equipment",
+   "cause": "Nobody owned the battery dates.",
+   "late_because": "",
+   "steps": [
+    {
+     "step": "reported",
+     "by": "Priya",
+     "on": "2026-09-21",
+     "note": "Nothing recorded from 1:00 to 4:05 on Sunday."
+    },
+    {
+     "step": "contained",
+     "by": "Priya",
+     "on": "2026-09-21",
+     "note": "The spare logger on the next shelf covered the same hours and stayed between 17 and 19."
+    },
+    {
+     "step": "stock decided",
+     "by": "Ruth",
+     "on": "2026-09-21",
+     "note": "Stock is fine, because the spare logger covers the gap."
+    },
+    {
+     "step": "cause found",
+     "by": "Priya",
+     "on": "2026-09-28",
+     "note": "The battery was changed 14 months ago and it is meant to last 12."
+    },
+    {
+     "step": "fix agreed",
+     "by": "Grace",
+     "on": "2026-09-29",
+     "note": "All batteries changed together every October, whatever they say."
+    },
+    {
+     "step": "fix done",
+     "by": "Tom",
+     "on": "2026-10-01",
+     "note": "All 11 changed."
+    },
+    {
+     "step": "proved",
+     "by": "Priya",
+     "on": "2026-11-02",
+     "note": "No gaps on any logger for a month."
+    },
+    {
+     "step": "closed",
+     "by": "Ruth",
+     "on": "2026-11-03",
+     "note": "Closed."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "The controlled drugs count was one short",
+   "harm": "critical",
+   "where": "CD cupboard",
+   "cause_kind": "process",
+   "cause": "The paperwork came after the medicine had already gone.",
+   "late_because": "",
+   "steps": [
+    {
+     "step": "reported",
+     "by": "Ana",
+     "on": "2026-09-24",
+     "note": "The register said 40 and I counted 39, twice."
+    },
+    {
+     "step": "contained",
+     "by": "Ruth",
+     "on": "2026-09-24",
+     "note": "Cupboard sealed, nobody in or out. All of that day's deliveries were called back to be counted."
+    },
+    {
+     "step": "stock decided",
+     "by": "Ruth",
+     "on": "2026-09-24",
+     "note": "Found the same afternoon. One pack was sent out and never written in the register. The pharmacy still had it."
+    },
+    {
+     "step": "cause found",
+     "by": "Priya",
+     "on": "2026-10-01",
+     "note": "The register is filled in after the van is loaded. That day the van was late and it got missed."
+    },
+    {
+     "step": "fix agreed",
+     "by": "Ruth",
+     "on": "2026-10-01",
+     "note": "The register is signed by two people before the pack leaves the cupboard. No signature, no pack."
+    },
+    {
+     "step": "fix done",
+     "by": "Ruth",
+     "on": "2026-10-02",
+     "note": "Started on 2 October and written into the procedure."
+    },
+    {
+     "step": "proved",
+     "by": "Priya",
+     "on": "2026-11-05",
+     "note": "5 weekly counts, all correct. Every line has two signatures."
+    },
+    {
+     "step": "closed",
+     "by": "Ruth",
+     "on": "2026-11-06",
+     "note": "Closed."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "A delivery came in with a torn seal",
+   "harm": "major",
+   "where": "Goods in",
+   "cause_kind": "supplier",
+   "cause": "The supplier opened cartons and nobody had said they must tell us.",
+   "late_because": "",
+   "steps": [
+    {
+     "step": "reported",
+     "by": "Tom",
+     "on": "2026-10-06",
+     "note": "One carton of 24 had its tape cut and stuck back."
+    },
+    {
+     "step": "contained",
+     "by": "Tom",
+     "on": "2026-10-06",
+     "note": "Put in the cage and photographed before anybody touched it."
+    },
+    {
+     "step": "stock decided",
+     "by": "Ruth",
+     "on": "2026-10-08",
+     "note": "Every pack was checked against the batch list from the maker. All 24 are real, but the seals on 2 packs were broken, so all 24 were sent back."
+    },
+    {
+     "step": "cause found",
+     "by": "Priya",
+     "on": "2026-10-14",
+     "note": "The supplier's own warehouse opened it to count it and did not tell us."
+    },
+    {
+     "step": "fix agreed",
+     "by": "Ruth",
+     "on": "2026-10-15",
+     "note": "The supplier tells us in writing before it opens a carton, and we refuse any that arrive open without that."
+    },
+    {
+     "step": "fix done",
+     "by": "Priya",
+     "on": "2026-10-22",
+     "note": "Agreement signed by both sides."
+    },
+    {
+     "step": "proved",
+     "by": "Grace",
+     "on": "2026-11-26",
+     "note": "9 deliveries since, all sealed."
+    },
+    {
+     "step": "closed",
+     "by": "Ruth",
+     "on": "2026-11-27",
+     "note": "Closed."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "The same box went out twice",
+   "harm": "minor",
+   "where": "Packing bench",
+   "cause_kind": "computer",
+   "cause": "The system let the same order go through twice.",
+   "late_because": "",
+   "steps": [
+    {
+     "step": "reported",
+     "by": "Dele",
+     "on": "2026-10-09",
+     "note": "The pharmacy got two of the same order, an hour apart."
+    },
+    {
+     "step": "contained",
+     "by": "Sam",
+     "on": "2026-10-09",
+     "note": "Second box brought back unopened by the same driver."
+    },
+    {
+     "step": "stock decided",
+     "by": "Ruth",
+     "on": "2026-10-09",
+     "note": "Back into stock. It never left the van's cold box and the logger inside shows 4 to 6 the whole way."
+    },
+    {
+     "step": "cause found",
+     "by": "Priya",
+     "on": "2026-10-15",
+     "note": "The screen froze, so the order was sent through again."
+    },
+    {
+     "step": "fix agreed",
+     "by": "Ruth",
+     "on": "2026-10-16",
+     "note": "Tell people not to press send twice."
+    },
+    {
+     "step": "fix done",
+     "by": "Dele",
+     "on": "2026-10-16",
+     "note": "Told everybody at the morning meeting."
+    },
+    {
+     "step": "did not work",
+     "by": "Priya",
+     "on": "2026-11-17",
+     "note": "It happened again on 12 November. Telling people was never going to be enough."
+    },
+    {
+     "step": "fix agreed",
+     "by": "Ruth",
+     "on": "2026-11-18",
+     "note": "The computer refuses an order number it has already sent."
+    },
+    {
+     "step": "fix done",
+     "by": "Priya",
+     "on": "2026-11-25",
+     "note": "Tested with 20 repeat orders and all 20 were refused."
+    },
+    {
+     "step": "proved",
+     "by": "Grace",
+     "on": "2026-12-28",
+     "note": "33 days, 4 repeats tried by accident, all refused."
+    },
+    {
+     "step": "closed",
+     "by": "Ruth",
+     "on": "2026-12-29",
+     "note": "Closed, on the second try."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "The procedure on the wall was the old one",
+   "harm": "minor",
+   "where": "Goods in",
+   "cause_kind": "process",
+   "cause": "Copies were printed with nobody keeping track of them.",
+   "late_because": "",
+   "steps": [
+    {
+     "step": "reported",
+     "by": "Grace",
+     "on": "2026-10-13",
+     "note": "The wall said version 3. We are on version 5."
+    },
+    {
+     "step": "contained",
+     "by": "Grace",
+     "on": "2026-10-13",
+     "note": "Taken down. Every other wall was checked and one more was found."
+    },
+    {
+     "step": "stock decided",
+     "by": "Ruth",
+     "on": "2026-10-13",
+     "note": "No stock affected. The two versions only differ in who signs."
+    },
+    {
+     "step": "cause found",
+     "by": "Priya",
+     "on": "2026-10-20",
+     "note": "Anybody can print one and nobody knows where the copies are."
+    },
+    {
+     "step": "fix agreed",
+     "by": "Ruth",
+     "on": "2026-10-21",
+     "note": "No paper copies. A code on the wall opens the current one."
+    },
+    {
+     "step": "fix done",
+     "by": "Priya",
+     "on": "2026-10-28",
+     "note": "7 codes up and the paper gone."
+    },
+    {
+     "step": "proved",
+     "by": "Grace",
+     "on": "2026-11-30",
+     "note": "Two walks round, no paper found."
+    },
+    {
+     "step": "closed",
+     "by": "Ruth",
+     "on": "2026-12-01",
+     "note": "Closed."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "The van was delivering without its temperature logger",
+   "harm": "major",
+   "where": "Van 1",
+   "cause_kind": "process",
+   "cause": "The logger was the last thing on the list, after everybody was ready to go.",
+   "late_because": "",
+   "steps": [
+    {
+     "step": "reported",
+     "by": "Sam",
+     "on": "2026-10-19",
+     "note": "Got to the third stop and saw the logger was still on the charger."
+    },
+    {
+     "step": "contained",
+     "by": "Dele",
+     "on": "2026-10-19",
+     "note": "Van called back. 3 deliveries had already been made."
+    },
+    {
+     "step": "stock decided",
+     "by": "Ruth",
+     "on": "2026-10-20",
+     "note": "2 deliveries were not cold items and it was 14 degrees outside, so they are fine. The third had 6 packs of eye drops that need the fridge. Those came back and were destroyed."
+    },
+    {
+     "step": "cause found",
+     "by": "Priya",
+     "on": "2026-10-27",
+     "note": "It is on the driver's list as number 14 of 14, after the engine is on."
+    },
+    {
+     "step": "fix agreed",
+     "by": "Ruth",
+     "on": "2026-10-28",
+     "note": "The van key hangs on the logger."
+    },
+    {
+     "step": "fix done",
+     "by": "Dele",
+     "on": "2026-10-29",
+     "note": "Done for both vans."
+    },
+    {
+     "step": "proved",
+     "by": "Priya",
+     "on": "2026-11-30",
+     "note": "52 trips and the logger was in every one."
+    },
+    {
+     "step": "closed",
+     "by": "Ruth",
+     "on": "2026-12-01",
+     "note": "Closed."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "A customer's licence had run out and we still sent medicine",
+   "harm": "critical",
+   "where": "Office",
+   "cause_kind": "computer",
+   "cause": "The check was once a year and licences do not wait for October.",
+   "late_because": "",
+   "steps": [
+    {
+     "step": "reported",
+     "by": "Grace",
+     "on": "2026-10-22",
+     "note": "Found it in the yearly check. It ran out on 30 September and we sent 2 orders after that."
+    },
+    {
+     "step": "contained",
+     "by": "Ruth",
+     "on": "2026-10-22",
+     "note": "Account stopped. The customer sent proof the same day that the new licence had been applied for on time."
+    },
+    {
+     "step": "stock decided",
+     "by": "Ruth",
+     "on": "2026-10-23",
+     "note": "Nothing called back. The new licence came through on 23 October."
+    },
+    {
+     "step": "cause found",
+     "by": "Priya",
+     "on": "2026-10-30",
+     "note": "We check once a year, in October. Anything that runs out in between is missed."
+    },
+    {
+     "step": "fix agreed",
+     "by": "Ruth",
+     "on": "2026-11-02",
+     "note": "The computer stops the account on the day the licence ends, and warns us 60 days before."
+    },
+    {
+     "step": "fix done",
+     "by": "Priya",
+     "on": "2026-11-16",
+     "note": "All 86 dates typed in, and checked by Dele."
+    },
+    {
+     "step": "proved",
+     "by": "Grace",
+     "on": "2026-12-17",
+     "note": "3 warnings came at 60 days and one account was stopped by itself."
+    },
+    {
+     "step": "closed",
+     "by": "Ruth",
+     "on": "2026-12-18",
+     "note": "Closed."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Two people had the same login",
+   "harm": "major",
+   "where": "Office",
+   "cause_kind": "process",
+   "cause": "People could not work without borrowing a login.",
+   "late_because": "It cannot be proved until somebody new starts, and that is 11 January.",
+   "steps": [
+    {
+     "step": "reported",
+     "by": "Priya",
+     "on": "2026-11-04",
+     "note": "Tom's name was on 6 records from a day when he was on holiday."
+    },
+    {
+     "step": "contained",
+     "by": "Priya",
+     "on": "2026-11-04",
+     "note": "Password changed. The 6 records were checked with Ana, who had made them, and signed again by her."
+    },
+    {
+     "step": "stock decided",
+     "by": "Ruth",
+     "on": "2026-11-05",
+     "note": "No stock affected."
+    },
+    {
+     "step": "cause found",
+     "by": "Priya",
+     "on": "2026-11-12",
+     "note": "Ana's account took 9 days to arrive when she started, so Tom gave her his."
+    },
+    {
+     "step": "fix agreed",
+     "by": "Ruth",
+     "on": "2026-11-13",
+     "note": "The account is ready before the first day, or the person does not start on the computer."
+    },
+    {
+     "step": "fix done",
+     "by": "Grace",
+     "on": "2026-11-20",
+     "note": "Added to the starter list, which Grace signs."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "The new cleaning spray is not on the approved list",
+   "harm": "minor",
+   "where": "Main store",
+   "cause_kind": "process",
+   "cause": "There was no plan for when the usual one runs out.",
+   "late_because": "",
+   "steps": [
+    {
+     "step": "reported",
+     "by": "Ana",
+     "on": "2026-11-19",
+     "note": "The usual one was out of stock and somebody bought another."
+    },
+    {
+     "step": "contained",
+     "by": "Dele",
+     "on": "2026-11-19",
+     "note": "Taken off the shelf. It was only used on the floor."
+    },
+    {
+     "step": "stock decided",
+     "by": "Ruth",
+     "on": "2026-11-19",
+     "note": "No stock affected."
+    },
+    {
+     "step": "cause found",
+     "by": "Priya",
+     "on": "2026-11-26",
+     "note": "The list names one brand and has no second choice."
+    },
+    {
+     "step": "fix agreed",
+     "by": "Grace",
+     "on": "2026-11-27",
+     "note": "Add two more that have the same ingredient."
+    },
+    {
+     "step": "fix done",
+     "by": "Priya",
+     "on": "2026-12-02",
+     "note": "List updated."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "A pharmacy says a bottle was half empty",
+   "harm": "major",
+   "where": "Complaint",
+   "cause_kind": "",
+   "cause": "",
+   "late_because": "Waiting for the maker's report. It was due on 18 December and we chased it on the 21st.",
+   "steps": [
+    {
+     "step": "reported",
+     "by": "Grace",
+     "on": "2026-11-23",
+     "note": "One bottle of liquid antibiotic, sealed, with about half in it."
+    },
+    {
+     "step": "contained",
+     "by": "Grace",
+     "on": "2026-11-23",
+     "note": "Asked for it back. The other 11 from that batch were weighed and are all right."
+    },
+    {
+     "step": "stock decided",
+     "by": "Ruth",
+     "on": "2026-11-25",
+     "note": "The rest of the batch can go out. This one is a fault from the factory, so the maker and the MHRA's defect team were told."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Fridge 1 was opened 61 times in one morning",
+   "harm": "minor",
+   "where": "Fridge 1",
+   "cause_kind": "process",
+   "cause": "The way orders print sends people back to the fridge again and again.",
+   "late_because": "",
+   "steps": [
+    {
+     "step": "reported",
+     "by": "Priya",
+     "on": "2026-12-07",
+     "note": "It stayed under 8 the whole time, but it touched 7.8."
+    },
+    {
+     "step": "contained",
+     "by": "Dele",
+     "on": "2026-12-07",
+     "note": "One person does the fridge picking for the rest of the week."
+    },
+    {
+     "step": "stock decided",
+     "by": "Ruth",
+     "on": "2026-12-07",
+     "note": "Stock is fine. It never went over 8."
+    },
+    {
+     "step": "cause found",
+     "by": "Priya",
+     "on": "2026-12-14",
+     "note": "Orders print one at a time, so somebody goes to the fridge for every single one."
+    },
+    {
+     "step": "fix agreed",
+     "by": "Ruth",
+     "on": "2026-12-15",
+     "note": "Print the fridge items for the whole hour on one sheet."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "The new alarm rang and nobody answered for 40 minutes",
+   "harm": "major",
+   "where": "Fridge 2",
+   "cause_kind": "",
+   "cause": "",
+   "late_because": "",
+   "steps": [
+    {
+     "step": "reported",
+     "by": "Dele",
+     "on": "2026-12-21",
+     "note": "It rang at 2:10. My phone was on silent and there is nobody after me."
+    },
+    {
+     "step": "contained",
+     "by": "Dele",
+     "on": "2026-12-21",
+     "note": "Got there at 3:05. The door was not shut properly. The highest reading was 8.9 and it was above 8 for 34 minutes."
+    },
+    {
+     "step": "stock decided",
+     "by": "Ruth",
+     "on": "2026-12-22",
+     "note": "Fine to use. The makers' letters from problem 1 cover more than this."
+    }
+   ]
+  }
+ ],
+ "change": {
+  "id": "C1",
+  "title": "An alarm that rings a phone",
+  "asked_by": "Priya",
+  "asked_on": "2026-09-19",
+  "because_of": 1,
+  "what_could_go_wrong": [
+   "It rings for nothing and people stop answering",
+   "It loses its signal and nobody notices",
+   "It is set to the wrong number"
+  ],
+  "approved_by": "Ruth",
+  "approved_on": "2026-09-22",
+  "live_on": "2026-10-02",
+  "looking_back": "Problem 15 is the hole in this one. We tested that it rings, and we never asked what happens if nobody picks up. It needs a second and a third person to ring."
+ }
+}
