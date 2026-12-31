@@ -2,6 +2,8 @@
 
 **The medicines fridge was too warm all night.**
 
+**[Click through it](https://maryclovers.github.io/quality-tracker/)**
+
 Tom comes in at ten to seven, the screen says 13.6, and there are 212 packs in there that should have been between 2 and 8. What happens next is not one decision, it is about seven, and different people have to make them.
 
 So I built the thing that keeps track. It follows a problem from "I found this" to "it is fixed and here is how we know", with somebody's name and a date on every step.
